@@ -12,7 +12,6 @@ import com.icure.cardinal.sdk.options.BasicSdkOptions
 import com.icure.cardinal.sdk.options.SdkOptions
 import com.icure.cardinal.sdk.storage.impl.FileStorageFacade
 import com.icure.cli.api.CliktConfig
-import com.icure.lib.fixParents
 import com.icure.lib.transferGroup
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
